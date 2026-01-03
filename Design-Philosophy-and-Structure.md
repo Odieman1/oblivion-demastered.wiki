@@ -57,7 +57,7 @@ Examples:
 
 **All names are lowercase only.**
 
-## Shortening Order:
+**Shortening Order:**
 
 **Sets go First.  3 letters, generally avoid vowels.**  If the set has a very short name, vowels can be added.
 Always use the first letter the set actually starts with, including vowels.
